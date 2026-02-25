@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎮 Tutorial Bekenrey - Aprende Pygame</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/monaco-editor/0.43.0/min/vs/loader.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo">
+                <h1><i class="fas fa-gamepad"></i> Bekenrey</h1>
+                <p>Tutorial de Pygame paso a paso</p>
+            </div>
+
+            <div class="progress-container">
+                <div class="progress-label">
+                    <span>Progreso</span>
+                    <span class="progress-percent">0%</span>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progressFill"></div>
+                </div>
+            </div>
+
+            <div class="lessons-menu">
+                <h3><i class="fas fa-book-open"></i> Lecciones</h3>
+                <div class="lesson-list" id="lessonList">
+                    <!-- Lecciones generadas dinámicamente -->
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <div id="lessonContent">
+                <!-- Contenido de lecciones generado dinámicamente -->
+            </div>
+        </main>
+    </div>
+
+    <script src="lessons.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
